@@ -1,6 +1,6 @@
 # 🛡️ Raksha First Responder
 
-Raksha First Responder is a secure, multi-agent disaster response coordination workflow for the Indian Army, designed to manage emergency search-and-rescue (SAR) operations, volunteer dispatch, and relief supply logistics during natural disasters (landslides, monsoons, earthquakes).
+Raksha First Responder is a secure multi-agent disaster response workflow for the Indian Army coordinating rescue operations and logistics.
 
 ---
 
